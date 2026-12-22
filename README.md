@@ -1,17 +1,15 @@
-# Tales of Vesperia PS3 - English Dub Patcher
+# Tales of Vesperia Playstation 3 English Dub Port Patch
 
 Replaces the Japanese voices of *Tales of Vesperia* for PS3 (BLJS10053) with the English voices from the Definitive Edition: scenes, battles, skits and movies.
 
-Text is not changed, so it works with the original Japanese game, the English fan patch and the Spanish patch.
+Texts are not changed, so it works with the original Japanese game and the English fan patch.
 
-This repository only has the patcher's code. The patch data (`dub_patch.dat`) contains game audio and is not included; the patcher needs it in the same folder.
+## Installation
 
-## Usage
-
-You need the game in folder format (not ISO) and about 4.3 GB free.
+You need the game in folder format (not on .ISO) and about 4.3 GB of free space.
 
 - **Windows:** open `Patch (Windows).exe`, choose the folder that contains `PS3_GAME` and click **Install dub**.
-- **Linux (64-bit):** the same with `Patch (Linux)`. If it does not open, run `chmod +x "Patch (Linux)"` first. The Linux window has not been tested yet.
+- **Linux (64-bit):** the same with `Patch (Linux)`. If it does not open, run `chmod +x "Patch (Linux)"` first.
 - **Without a window (Python 3.6+):**
 
   ```sh
@@ -21,9 +19,7 @@ You need the game in folder format (not ISO) and about 4.3 GB free.
 
 The original files are kept in `_DUB_BACKUP`, next to `PS3_GAME`. **Remove dub** puts them back.
 
-With the Spanish patch, install them in any order and remove the last one installed first.
-
-## Build
+## Build it yourself
 
 With the [.NET 10 SDK](https://dotnet.microsoft.com/download):
 
@@ -41,4 +37,7 @@ This creates `Patch.exe` and `Patch`. Put `dub_patch.dat` next to them.
 - `src/MainWindow.axaml`, `src/Program.cs`: the window, made with [Avalonia](https://avaloniaui.net/).
 - `patch.py`: the same patcher for the terminal.
 
-Unofficial fan project. *Tales of Vesperia*, its logo and its audio belong to Bandai Namco.
+## Credits
+
+Made by [@gxfito](https://twitter.com/gxfito) on Twitter
+This is an unofficial fan project. *Tales of Vesperia*, its logo and its audio belong to Bandai Namco.
