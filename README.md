@@ -49,5 +49,6 @@ This creates `Patch.exe` and `Patch`.
 - [VGAudio](https://github.com/Thealexbarney/VGAudio) (MIT) decodes the skit voices and the [LZMA SDK](https://www.7-zip.org/sdk.html) (public domain) compresses the skits.
 - The IS14 codec tables come from [vgmstream](https://github.com/vgmstream/vgmstream), and the Bink Audio format is based on [FFmpeg](https://ffmpeg.org/)'s decoder.
 
-Made by [@gxfito](https://twitter.com/gxfito) on Twitter
+Made by [@gxfito](https://twitter.com/gxfito) on Twitter.
+
 This is an unofficial fan project. *Tales of Vesperia*, its logo and its audio belong to Bandai Namco.
