@@ -21,6 +21,9 @@
   <ItemGroup>
     <PackageReference Include="Avalonia.Desktop" Version="12.2.2" />
     <PackageReference Include="Avalonia.Themes.Fluent" Version="12.2.2" />
+    <PackageReference Include="LZMA-SDK" Version="22.1.1" />
+    <PackageReference Include="VGAudio" Version="2.2.1" />
+    <EmbeddedResource Include="data/*" LogicalName="%(Filename)%(Extension)" />
     <AvaloniaResource Include="fondo.png;icono.ico" />
   </ItemGroup>
 </Project>
